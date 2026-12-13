@@ -1,0 +1,2 @@
+# studyScheme
+magic
