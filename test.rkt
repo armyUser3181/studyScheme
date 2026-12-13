@@ -18,3 +18,14 @@
 (f 2 2)
 
 (define (max2 x y) (if (< x y) (y) (x)))
+
+(define (endISEnd x)
+  (let ((ch (read)))
+  (if (equal? ch "end")
+      x
+      (cons ch (endISEnd x)))))
+
+(endISEnd '())
+
+
+
