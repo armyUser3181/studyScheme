@@ -1,7 +1,7 @@
 #lang sicp
 
 ( let ((msg "hello world") (msg_2 "end time")) 
-  (display msg)
+  
   (define (fac x) 
     (define (inter i) (
         if(= i 0) 1 
@@ -21,20 +21,30 @@
     (newline)
     (fac x)
   ))
-  
-  (define (inputList)
-    (define (inter arr)
-      (let ((ch (read))) (
-        if (equal? ch "end")
-        arr (begin
-          (inter arr)
-          (cons ch arr)
-        )
-      ))
-    )
-    (inter '())
+
+  (define ($read-line)
+    (define (inter arr ch) ( 
+      if (or (char=? ch #\newline) (char=? ch #\return))
+        arr 
+        (inter (cons ch arr) (read-char))
+    ))
+    (list->string (reverse ( inter '() (read-char) )))
   )
-  (display "enter: ")
-  (inputList)
-  (display msg_2)
+
+  (define (of-number-sing-list input)
+    (define (inter sour dest buffer) (
+      if (null? sour) dest (
+        let ((ch (car sour)))
+        (if (char<=? #\0 ch #\9) 
+          (inter (cdr sour) dest (cons ch buffer))
+        (inter (cdr sour) (cons ch (if (null? buffer) 
+          dest
+          (cons ( string->number (list->string buffer) ) dest)
+        )) '())
+    ))))
+    (reverse (inter (string->list input) '() '()) )
+  )
+
+  ;($read-line)
+  (of-number-sing-list "hello world")
 )

@@ -3,4 +3,4 @@ magic
 
 raco pkg install sicp
 
-racket test.rkt
+clear && racket test_2.rkt
