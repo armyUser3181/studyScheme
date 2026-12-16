@@ -45,6 +45,8 @@
     (reverse (inter (string->list input) '() '()) )
   )
 
+  
+
   ;($read-line)
   (of-number-sing-list "hello world")
 )
