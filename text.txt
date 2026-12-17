@@ -166,6 +166,126 @@ ss/(1-ss)^1/2로 한다
 
 ss를 존나 작게 한다
 
+삼각형을 만든다 그에 따른 호를 그린다
+
+60도가 제일 좋을듯 6각형을 그리고 그 원을 그린다
+6개의 삼각형으로 분리하고 한 삼각형을 절반으로 분리한다
+
+30도와 60도가 있는 삼각형이다
+
+반지름은 C로 한다 그 직각의 선은 B로 한다 그 사이의 선은 A로 한다
+
+그 다음 삼각형은 A을 B로 한다 A는 C-B로 한다 C는 sqrt(2BB-2CB+CC)로 한다
+
+A = C - B
+B = A
+C = sqrt(2BB-2CB+CC)
+
+새로운 판단 원에 삼각형을 그린다 그것을 절반으로 나눈다 직각 삼각형이 된다
+
+각도를 이용하여 sin을 그리고 cos을 구한다
+
+sin * cos / 2 은 그 삼각형의 크기이다 그리고 삼각형에 붙은 삼각형을 그린다
+
+( 1 - cos ) * sin / 2은 그 삼각형의 크기이다 두 크기를 합한다
+
+이제 이 두 삼각형은 두변이 1이고 각도는 처음 삼각형의 절반이다
+
+다음에는 그 붙은 삼각형의 공간만 구한다
+
+합친다
+
+s/2 - sc/2
+
+a + bi
+aa - bb + 2abi
+
+c = ss - cc
+s = 2sc
+
+C = ss - cc
+S = 2sc
+S/2c = s
+ss - C = cc
+sqrt(ss - C) = c
+
+S = 2sc
+SS = 4sscc
+CC = ssss + cccc - 2sscc
+CC = ssss + cccc - SS/2
+CC + SS/2 = ssss + cccc
+CC + SS/2 =
+
+ss + cc = 1
+1 - cc = ss
+
+(1 - cc)(1 - cc) + cccc
+(1 - ss)(1 - ss) + ssss
+
+1 - 2cc + cccc + cccc
+1 - 2ss + ssss + ssss
+
+1 - 2x + 2xx
+2xx - 2x + 1
+
+
+CC + SS/2 = 
+
+1 - SS + SS / 2 = 1 - SS / 2
+CC + (1 - CC) / 2 = CC / 2 + 1/2
+
+1 - 4cc + 4cccc = CC
+
+
+cc = x
+1 - 4x + 4xx = CC
+
+(-b +- sqrt(bb - 4ac) ) / 2a
+(-b +- b) / 2a
+-2/1
+
+(2x - 1)^2
+(2cc - 1)^2 = CC
+C = 2cc - 1
+(C + 1)/2 = cc
+
+C = 2(1 - ss ) - 1
+C = 1 - 2ss
+
+
+2 - SS = 2 - 4ss + 4ssss
+-SS = -4ss + 4ssss
+-SS = 4ss(ss - 1)
+
+
+
+1 - 4x + 4xx
+
+(C + 1)/2 = cc
+(1 - C)/2 = ss
+
+(sprt (* 0.5 (+ 1 c))) = c
+(sprt (* 0.5 (- 1 c))) = s
+
+
+( 1 - cos ) * sin / 2은 우리가 구할 가변 삼각형
+
+( 1 - 2c + cc ) ss / 2
+( 1 - 2c + cc ) (1 - cc) / 2
+( cc - 2c + 1 ) (1 - cc) / 4
+cc - 2c + 1 - cccc - 2ccc - cc
+1 - 2c + 2ccc - cccc
+
+
+ss/4 + sscc/4 - ssc
+
+(1-cc)/4 + cc(1-cc)/4 - 2(1-cc)c
+(1-cc)/4 * (1 + 4c + cc)
+
+
+
+
+
 
 
 

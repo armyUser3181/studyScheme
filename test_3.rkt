@@ -20,9 +20,10 @@
 ($sin 1000.0 0.0000000000001)
 (sin 1000.0)
 
-(define ($pi d)
-    (define (cul x y)
-        (sqrt (* (/ y 4) (+ (* y y) (* x x) (* 2 x y) ) )))
-    (cul (* d d) (- 1.0 (* d d)) ))
+(define ($pi ang d)
+    (define (iter a b c v)
+        (if (c < d)
+            d
+            (iter ))))
 
 ($pi 0.00000001)
