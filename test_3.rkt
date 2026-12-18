@@ -20,10 +20,13 @@
 ($sin 1000.0 0.0000000000001)
 (sin 1000.0)
 
-(define ($pi ang d)
-    (define (iter a b c v)
-        (if (c < d)
-            d
-            (iter ))))
+(define ($PI d)
+    (define (iter i v)
+        (define (col x)
+            (* d (- (sqrt (- 1 (* x x)) ) x)))
+        (if (> i (sqrt 0.5))
+            v
+            (iter (+ i d) (+ v (col i)))))
+    ( * 8 (iter 0 0) ))
 
-($pi 0.00000001)
+($PI 0.00000001)
