@@ -1,0 +1,107 @@
+
+xx + yy = 1
+
+1 - xx = yy
+
+sqrt(1 - xx) = yy
+
+f = 1 - xx
+q = sqrt(x)
+
+q(f(x))
+
+q'(f(x))*f'(x)
+
+x(1-xx)^(-0.5)
+
+(x2-x4)^(-0.5)
+
+-1/2(2x-4x3)(x2-x4)^(-1.5)
+
+으아 다른 접근으로 가는걸로 하자
+
+tan = y/x
+
+(a + bi)^2 = aa - bb + 2abi
+
+T = (2ab) / (a+b)(a-b)
+
+A/B = (2ab) / (a+b)(a-b)
+
+(a+b)(a-b)A = 2abB
+
+(aa-bb)A = 2abB
+
+(1-4a2b2)A2 = 2a2b2B2
+
+1-4a2b2 = 2a2b2B2/A2
+
+( 1-4a2b2 ) / 2a2b = B2/A2
+
+1/2a2b2
+
+(a+b)(a-b)A = 2abB
+
+A / B = 2ab / (a+b)(a-b)
+
+A / B = (a+b)(a+b) + 1 / (a+b)(a-b)
+A / B = 2ab / (2aa - 1)
+
+(a+b)^2 = aa + bb + 2ab = 1 + 2ab
+aa + bb = 1
+a4+b4+2a2b2 = 1
+
+포기 그냥 cos 가자
+
+a+bi
+
+aa - bb + 2abi
+
+C = aa - bb
+C = cc - ss
+
+cc + ss = 1
+ss = 1 - cc
+
+C = 2cc - 1
+( C + 1 ) / 2 = cc
+
+cos 반값 논리
+
+x 함수의 각도를 a라고 하자
+
+a의 cos을 구한다
+
+그 호의 절반이다 오
+
+계속 줄인다
+
+sqrt(1 - xx) = y 의 그래프를 그린다
+
+그 cos 값이랑 뺀다 ( 0에 가까울수록 1이다 )
+
+
+변수 -> count / 적분합 / cos
+
+흠 cos은 1로 수렴해서 안 좋대 다시 하자
+
+C = 2cc - 1
+
+CC = 4cccc - 4cc + 1
+
+ss + cc = 1
+cc = 1 - ss
+
+SS = 4cccc - 4cc
+SS = 4cc(cc - 1)
+
+SS = -4(1 - ss)(ss)
+
+SS = 4ssss - 4ss
+
+C = 2cc - 1
+
+1 - C = 1 - cc
+
+- C = - cc
+
